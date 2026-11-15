@@ -16,8 +16,8 @@ void BioEnemyShip::Update(const GameTime& gameTime)
 	if (IsActive())
 	{
 		float x = sin(gameTime.GetTotalTime() * Math::PI + GetIndex());
-		x *= GetSpeed() * gameTime.GetElapsedTime() * 1.4f;
-		TranslatePosition(x, GetSpeed() * gameTime.GetElapsedTime());
+		x *= GetSpeed() * gameTime.GetElapsedTime() * 10.2f;
+		TranslatePosition( GetSpeed() * gameTime.GetElapsedTime() ,x);
 
 		if (!IsOnScreen()) Deactivate();
 	}
