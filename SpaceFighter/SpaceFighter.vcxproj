@@ -185,7 +185,11 @@
     <ClCompile Include="MainMenuScreen.cpp" />
     <ClCompile Include="PlayerShip.cpp" />
     <ClCompile Include="Projectile.cpp" />
+    <ClCompile Include="Rapid.cpp" />
+    <ClCompile Include="RapidProj.cpp" />
     <ClCompile Include="Ship.cpp" />
+    <ClCompile Include="Sniper.cpp" />
+    <ClCompile Include="SniperProj.cpp" />
     <ClCompile Include="SpaceFighter.cpp" />
     <ClCompile Include="TriggerType.cpp" />
     <ClCompile Include="Weapon.cpp" />
@@ -210,7 +214,11 @@
     <ClInclude Include="MainMenuScreen.h" />
     <ClInclude Include="PlayerShip.h" />
     <ClInclude Include="Projectile.h" />
+    <ClInclude Include="Rapid.h" />
+    <ClInclude Include="RapidProj.h" />
     <ClInclude Include="Ship.h" />
+    <ClInclude Include="Sniper.h" />
+    <ClInclude Include="SniperProj.h" />
     <ClInclude Include="SpaceFighter.h" />
     <ClInclude Include="TriggerType.h" />
     <ClInclude Include="Weapon.h" />

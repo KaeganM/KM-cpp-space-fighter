@@ -12,6 +12,8 @@ void PlayerShip::LoadContent(ResourceManager& resourceManager)
 	AudioSample* pAudio = resourceManager.Load<AudioSample>("Audio\\Effects\\Laser.wav");
 	pAudio->SetVolume(0.5f);
 	GetWeapon("Main Blaster")->SetFireSound(pAudio);
+	GetWeapon("Rapid Lazar")->SetFireSound(pAudio);
+	GetWeapon("Sniper")->SetFireSound(pAudio);
 
 	SetPosition(Game::GetScreenCenter() + Vector2::UNIT_Y * 300);
 
@@ -27,6 +29,24 @@ void PlayerShip::HandleInput(const InputState& input)
 {
 	if (IsActive())
 	{
+		if (input.IsNewKeyPress(Key::Z))
+		{
+			GetWeapon("Main Blaster")->Activate();
+			GetWeapon("Rapid Lazar")->Deactivate();
+			GetWeapon("Sniper")->Deactivate();
+		}
+		if (input.IsNewKeyPress(Key::X))
+		{
+			GetWeapon("Rapid Lazar")->Activate();
+			GetWeapon("Main Blaster")->Deactivate();
+			GetWeapon("Sniper")->Deactivate();
+		}
+		if (input.IsNewKeyPress(Key::C))
+		{
+			GetWeapon("Sniper")->Activate();
+			GetWeapon("Main Blaster")->Deactivate();
+			GetWeapon("Rapid Lazar")->Deactivate();
+		}
 		Vector2 direction;
 		if (input.IsKeyDown(Key::DOWN)) direction.Y++;
 		if (input.IsKeyDown(Key::UP)) direction.Y--;

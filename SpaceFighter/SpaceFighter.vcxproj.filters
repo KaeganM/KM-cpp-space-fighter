@@ -101,6 +101,18 @@
     <ClCompile Include="Weapon.cpp">
       <Filter>Source Files\Game Objects\Weapons</Filter>
     </ClCompile>
+    <ClCompile Include="Rapid.cpp">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClCompile>
+    <ClCompile Include="RapidProj.cpp">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClCompile>
+    <ClCompile Include="Sniper.cpp">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClCompile>
+    <ClCompile Include="SniperProj.cpp">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="MainMenuScreen.h">
@@ -156,6 +168,18 @@
     </ClInclude>
     <ClInclude Include="Explosion.h">
       <Filter>Source Files\Game Objects\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="Rapid.h">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClInclude>
+    <ClInclude Include="RapidProj.h">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClInclude>
+    <ClInclude Include="Sniper.h">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
+    </ClInclude>
+    <ClInclude Include="SniperProj.h">
+      <Filter>Source Files\Game Objects\Weapons</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

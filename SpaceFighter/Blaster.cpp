@@ -18,6 +18,8 @@ void Blaster::Fire(TriggerType triggerType)
 	AudioSample* pAudio = GetFireSound();
 	if (pAudio) pAudio->Play();
 
+	pProjectile->SetDamage(GetDamage());
+	pProjectile->SetColor(Color::WHITE);
 	pProjectile->Activate(GetPosition(), IsAttachedToPlayer());
 	m_cooldown = m_cooldownSeconds;
 }

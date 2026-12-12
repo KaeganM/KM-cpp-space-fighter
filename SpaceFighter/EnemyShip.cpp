@@ -4,7 +4,7 @@
 
 EnemyShip::EnemyShip()
 {
-	SetMaxHitPoints(1);
+	SetMaxHitPoints(5);
 	SetCollisionRadius(20);
 }
 
@@ -44,4 +44,5 @@ void EnemyShip::Hit(const float damage)
 {
 	Ship::Hit(damage);
 	std::cout << "Debug Destroyed!" << std::endl;
+	std::cout << damage << std::endl;
 }

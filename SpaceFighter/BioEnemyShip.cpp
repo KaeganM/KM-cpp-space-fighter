@@ -6,7 +6,7 @@
 BioEnemyShip::BioEnemyShip()
 {
 	SetSpeed(150);
-	SetMaxHitPoints(1);
+	SetMaxHitPoints(5);
 	SetCollisionRadius(20);
 }
 

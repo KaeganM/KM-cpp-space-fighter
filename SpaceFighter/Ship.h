@@ -99,7 +99,7 @@ private:
 
 	float m_speed = 3000; // pixels per second
 
-	float m_maxHitPoints = 3;
+	float m_maxHitPoints = 7;
 	float m_hitPoints = m_maxHitPoints;
 
 	bool m_isInvulnurable = false;

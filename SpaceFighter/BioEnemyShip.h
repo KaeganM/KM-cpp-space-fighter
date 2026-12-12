@@ -29,5 +29,5 @@ public:
 private:
 
 	Texture *m_pTexture = nullptr;
-
+	
 };

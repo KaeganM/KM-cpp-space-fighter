@@ -3,6 +3,8 @@
 
 #include "KatanaEngine.h"
 #include "Projectile.h"
+#include "RapidProj.h"
+#include "SniperProj.h"
 #include "TriggerType.h"
 
 using namespace KatanaEngine;
@@ -54,7 +56,7 @@ public:
 	virtual void Activate() { m_isActive = true; }
 
 	/** @brief Deactivate the weapon. */
-	virtual void Dectivate() { m_isActive = false; }
+	virtual void Deactivate() { m_isActive = false; }
 
 	/** @brief Determine if the weapon is active.
 		@return True if the weapon is active. */
@@ -67,6 +69,14 @@ public:
 	/** @brief Get the sound that will be played when the weapon is fired.
 		@return A pointer to the audio sample. */
 	virtual AudioSample* GetFireSound() { return m_pFireSound; }
+
+	/** @brief Set the amount of damage dealt by projectiles fired by this weapon.
+		@param damage The amount of damage dealt by each projectile. */
+	virtual void SetDamage(const float damage) { m_damage = damage; }
+
+	/** @brief Get the amount of damage dealt by projectiles fired by this weapon.
+		@return The amount of damage dealt by each projectile. */
+	virtual float GetDamage() const { return m_damage; }
 
 	/** @brief Determine if the weapon is attached to the player.
 		@return True if the weapon is attached to the player. */
@@ -118,6 +128,8 @@ private:
 	std::vector<Projectile *> *m_pProjectiles = nullptr;
 
 	AudioSample* m_pFireSound = nullptr;
+
+	float m_damage = 3;
 
 };
 

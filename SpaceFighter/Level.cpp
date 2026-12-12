@@ -2,6 +2,8 @@
 #include "Level.h"
 #include "EnemyShip.h"
 #include "Blaster.h"
+#include "Rapid.h"
+#include "Sniper.h"
 #include "GameplayScreen.h"
 
 std::vector<Explosion *> Level::s_explosions;
@@ -46,9 +48,21 @@ Level::Level()
 
 	// Setup player ship
 	m_pPlayerShip = new PlayerShip();
+
 	Blaster *pBlaster = new Blaster("Main Blaster");
 	pBlaster->SetProjectilePool(&m_projectiles);
 	m_pPlayerShip->AttachItem(pBlaster, Vector2::UNIT_Y * -20);
+
+	Rapid* pRapid = new Rapid("Rapid Lazar");
+	pRapid->SetProjectilePool(&m_projectiles);
+	pRapid->Deactivate();
+	m_pPlayerShip->AttachItem(pRapid, Vector2::UNIT_Y * -20);
+
+	Sniper* pSniper = new Sniper("Sniper");
+	pSniper->SetProjectilePool(&m_projectiles);
+	pSniper->Deactivate();
+	m_pPlayerShip->AttachItem(pSniper, Vector2::UNIT_Y * -20);
+
 
 	for (int i = 0; i < 100; i++)
 	{

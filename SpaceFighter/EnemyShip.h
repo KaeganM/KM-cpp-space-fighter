@@ -57,5 +57,4 @@ private:
 
 	double m_activationSeconds = 0;
 
-
 };

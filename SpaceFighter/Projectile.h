@@ -35,6 +35,14 @@ public:
 		@return The amount of damage the projectile will deal. */
 	virtual float GetDamage() const { return m_damage; }
 
+	/** @brief Set the amount of damage the projectile will deal.
+		@param damage The amount of damage the projectile will deal. */
+	virtual void SetDamage(const float damage) { m_damage = damage; }
+
+	/** @brief Set the color used to render the projectile.
+		@param color The projectile color. */
+	virtual void SetColor(const Color& color) { m_color = color; }
+
 	/** @brief Get the string representation of the projectile.
 		@return The string representation of the projectile. */
 	virtual std::string ToString() const;
@@ -49,10 +57,6 @@ protected:
 	/** @brief Set the speed of the projectile.
 		@param speed The speed of the projectile. */
 	virtual void SetSpeed(const float speed) { m_speed = speed; }
-
-	/** @brief Set the amount of damage the projectile will deal.
-		@param damage The amount of damage the projectile will deal. */
-	virtual void SetDamage(const float damage) { m_damage = damage; }
 
 	/** @brief Set the direction of the projectile.
 		@param direction The direction of the projectile. */
@@ -77,10 +81,11 @@ protected:
 
 private:
 
-	static Texture *s_pTexture;
+	static Texture* s_pTexture;
 
 	float m_speed = 500; // pixels per second
-	float m_damage = 1;
+	float m_damage = 3;
+	Color m_color = Color::WHITE;
 
 	Vector2 m_direction;
 
