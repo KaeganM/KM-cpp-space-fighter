@@ -2,6 +2,7 @@
 
 #include "Level02.h"
 #include "BioEnemyShip.h"
+#include "BossEnemyShip.h"
 
 
 void Level02::LoadContent(ResourceManager& resourceManager)
@@ -43,6 +44,14 @@ void Level02::LoadContent(ResourceManager& resourceManager)
 		pEnemy->Initialize(position, (float)delay);
 		AddGameObject(pEnemy);
 	}
+
+	position.Set(Game::GetScreenWidth() / 2.0f, -pTexture->GetCenter().Y);
+
+	BossEnemyShip* pEnemy2 = new BossEnemyShip();
+	pEnemy2->SetTexture(pTexture);
+	pEnemy2->SetCurrentLevel(this);
+	pEnemy2->Initialize(position, (float)delay);
+	AddGameObject(pEnemy2);
 
 	SetBackground(resourceManager.Load<Texture>("Textures\\Logo.png"));
 
