@@ -2,12 +2,14 @@
 
 #include "Level01.h"
 #include "BioEnemyShip.h"
+#include "BossEnemyShip.h"
 
 
 void Level01::LoadContent(ResourceManager& resourceManager)
 {
 	// Setup enemy ships
 	Texture *pTexture = resourceManager.Load<Texture>("Textures\\BioEnemyShip.png");
+	Texture* pTexture2 = resourceManager.Load<Texture>("Textures\\BioEnemyShip.png");
 
 	const int COUNT = 21;
 
@@ -41,8 +43,18 @@ void Level01::LoadContent(ResourceManager& resourceManager)
 		pEnemy->SetTexture(pTexture);
 		pEnemy->SetCurrentLevel(this);
 		pEnemy->Initialize(position, (float)delay);
+
+
 		AddGameObject(pEnemy);
 	}
+
+	position.Set(Game::GetScreenWidth() / 2.0f, -pTexture2->GetCenter().Y);
+
+	BossEnemyShip* pEnemy2 = new BossEnemyShip();
+	pEnemy2->SetTexture(pTexture2);
+	pEnemy2->SetCurrentLevel(this);
+	pEnemy2->Initialize(position, (float)delay);
+	AddGameObject(pEnemy2);
 
 	// Setup background
 	SetBackground(resourceManager.Load<Texture>("Textures\\SpaceBackground01.png"));

@@ -18,7 +18,7 @@ public:
 	virtual void SetTexture(Texture *pTexture) { m_pTexture = pTexture; }
 
 	/** @brief Updates the enemy ship.
-		@param gameTime A reference to the game time object. */
+		@param gameTime A reference to the game time object. */ 
 	virtual void Update(const GameTime& gameTime);
 
 	/** @brief Draws the enemy ship.
